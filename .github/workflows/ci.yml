@@ -40,7 +40,7 @@ jobs:
       - uses: actions/download-artifact@v7
         with:
           pattern: GhidraTek2465_Ghidra_*
-      - run: ls -R 'GhidraTek2465_Ghidra_*'
+      - run: ls -R .
       - name: Upload distribution
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
